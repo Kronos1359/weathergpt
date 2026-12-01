@@ -378,7 +378,7 @@ onBeforeUnmount(() => {
     <div v-else-if="!loading && !error" class="location-placeholder">
       <div class="placeholder-symbol">⌖</div>
       <h3>Weather starts with your location.</h3>
-      <p>Allow location access to discover the nearest supported weather location and personalised updates.</p>
+      <p style="color:darkblue">Allow location access to discover the nearest supported weather location and personalised updates.</p>
       <button @click="requestLocation">Find my location</button>
     </div>
 
